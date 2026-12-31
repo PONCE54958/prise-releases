@@ -33,16 +33,16 @@
         {
           "version": "1.3.6",
           "buildVersion": "21.51.1",
-          "date": "2026-12-31T07:46:45Z",
+          "date": "2026-12-31T08:08:56Z",
           "localizedDescription": "Mejoras y correcciones de Prise 1.3.6 sobre YouTube 21.51.1.",
           "downloadURL": "https://github.com/PONCE54958/prise-releases/releases/latest/download/Prise.ipa",
-          "size": 145905741,
+          "size": 145912230,
           "minOSVersion": "17.0"
         }
       ],
       "version": "1.3.6",
-      "versionDate": "2026-12-31T07:46:45Z",
-      "size": 145905741
+      "versionDate": "2026-12-31T08:08:56Z",
+      "size": 145912230
     }
   ],
   "news": []
