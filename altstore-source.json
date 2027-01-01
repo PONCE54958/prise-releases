@@ -33,16 +33,16 @@
         {
           "version": "1.3.6",
           "buildVersion": "21.51.1",
-          "date": "2027-01-01T08:25:58Z",
+          "date": "2027-01-01T17:25:59Z",
           "localizedDescription": "• Rediseño total de Prise (Fases 1–4): Nuevo panel «Prise Hub» con mosaico de módulos, páginas con filas propias, pestañas, Experimentos, Descargas y Copias de seguridad rediseñados. También cambian la bienvenida, Novedades, avisos, reproductor de audio, mini reproductor, playlist, editores de disposición y visor de avatar.\n• Novedades con descripciones: Cada tarjeta del popup de Novedades muestra ahora el título del cambio y su descripción, agrupados por tema y en secciones de novedades y correcciones.\n• Ajustes migrados sin pérdidas: Las preferencias existentes pasan de las claves antiguas YTKACE a las claves Prise automáticamente en el primer arranque.\n• Botones y gestos renovados: Pulsado de 90 ms en botones y tarjetas, acciones principales en cápsulas de acento y controles circulares en navegación y listas.\n• Vídeos musicales siempre a 1x: Nueva opción en Player › velocidad que detecta los vídeos musicales, los reproduce a 1.0x y devuelve tu velocidad seleccionada al pasar a un vídeo normal.\n• Rebranding visible completo: La interfaz muestra Prise en todos los textos, conservando el crédito «basado en YTKACE» en README y Acerca de.\nCorrecciones\n• Descripciones del popup de Novedades: Las notas de la release se generan con título y descripción, de modo que las tarjetas ya no quedan reducidas a una sola línea.",
           "downloadURL": "https://github.com/PONCE54958/prise-releases/releases/latest/download/Prise.ipa",
-          "size": 145926100,
+          "size": 145929094,
           "minOSVersion": "17.0"
         }
       ],
       "version": "1.3.6",
-      "versionDate": "2027-01-01T08:25:58Z",
-      "size": 145926100
+      "versionDate": "2027-01-01T17:25:59Z",
+      "size": 145929094
     }
   ],
   "news": []
